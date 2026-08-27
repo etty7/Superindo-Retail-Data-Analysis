@@ -74,3 +74,6 @@ Berdasarkan hasil analisis data penjualan Superindo 2023, berikut rekomendasi ya
 Dataset: Data Transaksi Superindo 2023 | 10.000 baris | 15 kolom
 Tools: Python (Pandas, Matplotlib, Seaborn) + Excel (Pivot Table + Dashboard)
 Dimensi analisis: 9 Kategori Produk · 10 Kota · 4 Tipe Member · 8 Metode Pembayaran · 12 Bulan
+
+## Dashboard Preview
+[View interactive Dashboard](https://docs.google.com/spreadsheets/d/1UStpNQTihDJk1PbRslnpdchUlhOr-GD6/edit?usp=sharing&ouid=117088864560397221542&rtpof=true&sd=true)
